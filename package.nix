@@ -1,13 +1,13 @@
 { pkgs ? import <nixpkgs> { } }:
 
 let
-  version = "3.7.2";
+  version = "3.8.2";
 
   # Fetch official Joplin Server release layers
   image = pkgs.dockerTools.pullImage {
     imageName = "joplin/server";
-    imageDigest = "sha256:a7239534dfaafba31b0797f5ff3884b8bb794b8f5e8da9baa476c9e8ad9cca5c";
-    sha256 = "sha256-nIjGWSVeRn3X99yWY6N7Ok8jrCaBFkoxsVCZfSyrsPQ=";
+    imageDigest = "sha256:214e630957c51c588431361b225168347c9ea44b92640621da5bb94c176812fc";
+    sha256 = "sha256-xuNBsttm/GyVHycg50U4w1WUaF7ASgeHO4FUZFIBbPg=";
     finalImageName = "joplin/server";
     finalImageTag = version;
   };
